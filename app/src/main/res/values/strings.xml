@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TextMetrics</string>
+    <string name="enter_text">Enter your text here</string>
+    <string name="count">Count</string>
+    <string name="result">Result:</string>
+    <string name="warning">Please enter some text!</string>
+    <string-array name="metrics_array">
+        <item>Sentences</item>
+        <item>Words</item>
+        <item>Chars</item>
+        <item>Numbers</item>
+    </string-array>
+</resources>
